@@ -1,4 +1,4 @@
-#Sobre mi
+# Sobre mi
 Estudiante de Desarrollo Web en JAP y Arte Digital & Electonico en UDELAR. 
 
 ![Animación](https://media1.tenor.com/m/ulcNViuFcToAAAAd/chiikawa-hachiware.gif)
