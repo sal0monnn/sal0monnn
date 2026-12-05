@@ -1,5 +1,5 @@
 # Sobre mi
-Estudiante de çArte Digital & Electonico en UDELAR. 
+Estudiante en Arte Digital & Electonico en la UDELAR. 
 
 ![Animación](https://media1.tenor.com/m/ulcNViuFcToAAAAd/chiikawa-hachiware.gif)
 
